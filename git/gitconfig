@@ -36,3 +36,5 @@
   log = log --oneline --graph --decorate --all
   po = pull origin
   st = status
+[credential]
+	helper = osxkeychain

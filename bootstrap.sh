@@ -22,7 +22,7 @@ fi
 
 ### Clone dotfiles
 if [ ! -d "$HOME/.dotfiles" ]; then
-  git clone https://github.com/kurnhyalcantara/dotfiles.git
+  git clone https://github.com/kurnhyalcantara/.dotfiles.git
 fi
 
 ### Symlink
@@ -122,7 +122,7 @@ fi
 
 ### Symlink LazyVim config
 mkdir -p "$HOME/.config"
-ln -sf "$HOME/.dotfiles/nvim" "$HOME/.config/nvim"
+ln -sfn "$HOME/.dotfiles/nvim" "$HOME/.config/nvim"
 
 echo "✅ Neovim + LazyVim setup done"
 
